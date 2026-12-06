@@ -1,0 +1,6 @@
+Condição,Melhor RMSD no Top 1,Melhor RMSD no Top 5,Melhor RMSD no Top 10
+Vina | Lig. Rígido,5,5,5
+Vina | Lig. Flexível,2,4,5
+Vinardo | Lig. Rígido,5,5,5
+Vinardo | Lig. Flexível,5,5,5
+Vina | Lig. Flex + Tyr258 Flex,4,5,5

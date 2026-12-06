@@ -1,0 +1,249 @@
+cond_id,condicao,repeticao,rank,afinidade,rmsd,sucesso_2A,is_best_rmsd
+vina_rigid,Vina | Lig. Rígido,1,1,-10.63,0.6026332878421047,True,True
+vina_rigid,Vina | Lig. Rígido,1,2,-9.792,9.09913601154189,False,False
+vina_rigid,Vina | Lig. Rígido,1,3,-8.921,9.15448274148959,False,False
+vina_rigid,Vina | Lig. Rígido,1,4,-8.749,9.19132660858971,False,False
+vina_rigid,Vina | Lig. Rígido,1,5,-8.669,1.781326669281159,True,False
+vina_rigid,Vina | Lig. Rígido,1,6,-8.459,7.018262269772175,False,False
+vina_rigid,Vina | Lig. Rígido,1,7,-8.458,9.316800121843583,False,False
+vina_rigid,Vina | Lig. Rígido,1,8,-8.254,8.798493381233822,False,False
+vina_rigid,Vina | Lig. Rígido,1,9,-8.222,6.102849797336171,False,False
+vina_rigid,Vina | Lig. Rígido,1,10,-8.212,8.56385930764593,False,False
+vina_rigid,Vina | Lig. Rígido,2,1,-10.63,0.6023024690558471,True,True
+vina_rigid,Vina | Lig. Rígido,2,2,-9.776,9.099919349748275,False,False
+vina_rigid,Vina | Lig. Rígido,2,3,-8.928,9.155480127875492,False,False
+vina_rigid,Vina | Lig. Rígido,2,4,-8.751,9.210371633005746,False,False
+vina_rigid,Vina | Lig. Rígido,2,5,-8.449,7.033473659989722,False,False
+vina_rigid,Vina | Lig. Rígido,2,6,-8.308,9.069871391400126,False,False
+vina_rigid,Vina | Lig. Rígido,2,7,-8.27,2.840560396159668,False,False
+vina_rigid,Vina | Lig. Rígido,2,8,-8.229,8.552478034667,False,False
+vina_rigid,Vina | Lig. Rígido,2,9,-8.185,6.113073519641202,False,False
+vina_rigid,Vina | Lig. Rígido,2,10,-7.862,9.18935623105089,False,False
+vina_rigid,Vina | Lig. Rígido,3,1,-10.65,0.6175239537552684,True,True
+vina_rigid,Vina | Lig. Rígido,3,2,-10.1,0.6468864265434499,True,False
+vina_rigid,Vina | Lig. Rígido,3,3,-9.769,9.099840394352656,False,False
+vina_rigid,Vina | Lig. Rígido,3,4,-8.911,9.15811586784346,False,False
+vina_rigid,Vina | Lig. Rígido,3,5,-8.752,9.182321573524606,False,False
+vina_rigid,Vina | Lig. Rígido,3,6,-8.441,7.030894987536739,False,False
+vina_rigid,Vina | Lig. Rígido,3,7,-8.259,9.015455724370064,False,False
+vina_rigid,Vina | Lig. Rígido,3,8,-8.225,8.602599496820266,False,False
+vina_rigid,Vina | Lig. Rígido,3,9,-8.187,2.5316248664110512,False,False
+vina_rigid,Vina | Lig. Rígido,3,10,-7.915,9.202971948632012,False,False
+vina_rigid,Vina | Lig. Rígido,4,1,-10.63,0.6168085125497589,True,True
+vina_rigid,Vina | Lig. Rígido,4,2,-9.79,9.098034499211694,False,False
+vina_rigid,Vina | Lig. Rígido,4,3,-8.908,9.156684603379611,False,False
+vina_rigid,Vina | Lig. Rígido,4,4,-8.748,9.183751706284982,False,False
+vina_rigid,Vina | Lig. Rígido,4,5,-8.434,7.030793424615417,False,False
+vina_rigid,Vina | Lig. Rígido,4,6,-8.314,6.247418007188126,False,False
+vina_rigid,Vina | Lig. Rígido,4,7,-8.305,9.3610539118816,False,False
+vina_rigid,Vina | Lig. Rígido,4,8,-8.265,2.6326776488382144,False,False
+vina_rigid,Vina | Lig. Rígido,4,9,-8.211,8.554153526593877,False,False
+vina_rigid,Vina | Lig. Rígido,4,10,-8.191,8.780650550784948,False,False
+vina_rigid,Vina | Lig. Rígido,5,1,-10.63,0.6057043601651527,True,True
+vina_rigid,Vina | Lig. Rígido,5,2,-9.779,9.099897158062156,False,False
+vina_rigid,Vina | Lig. Rígido,5,3,-8.907,9.156088721278484,False,False
+vina_rigid,Vina | Lig. Rígido,5,4,-8.824,1.43276159472108,True,False
+vina_rigid,Vina | Lig. Rígido,5,5,-8.744,9.218322881568326,False,False
+vina_rigid,Vina | Lig. Rígido,5,6,-8.45,7.011291023084452,False,False
+vina_rigid,Vina | Lig. Rígido,5,7,-8.395,9.332441866682053,False,False
+vina_rigid,Vina | Lig. Rígido,5,8,-8.223,8.548850437946884,False,False
+vina_rigid,Vina | Lig. Rígido,5,9,-8.202,9.005099168441264,False,False
+vina_rigid,Vina | Lig. Rígido,5,10,-8.159,5.9740703888039866,False,False
+vina_flex,Vina | Lig. Flexível,1,1,-9.852,1.49296827816782,True,False
+vina_flex,Vina | Lig. Flexível,1,2,-9.64,2.9385413929493867,False,False
+vina_flex,Vina | Lig. Flexível,1,3,-9.46,0.9427603388658545,True,True
+vina_flex,Vina | Lig. Flexível,1,4,-9.181,9.466143353816273,False,False
+vina_flex,Vina | Lig. Flexível,1,5,-9.072,2.384250355256021,False,False
+vina_flex,Vina | Lig. Flexível,1,6,-8.916,9.129559828613358,False,False
+vina_flex,Vina | Lig. Flexível,1,7,-8.865,2.426319066072023,False,False
+vina_flex,Vina | Lig. Flexível,1,8,-8.782,9.214496966674098,False,False
+vina_flex,Vina | Lig. Flexível,1,9,-8.545,8.699079464274897,False,False
+vina_flex,Vina | Lig. Flexível,1,10,-8.079,2.7252205420281697,False,False
+vina_flex,Vina | Lig. Flexível,2,1,-9.842,1.4809483794826575,True,False
+vina_flex,Vina | Lig. Flexível,2,2,-9.653,2.655000472765422,False,False
+vina_flex,Vina | Lig. Flexível,2,3,-9.507,1.1044448844067813,True,True
+vina_flex,Vina | Lig. Flexível,2,4,-9.162,9.432792665993215,False,False
+vina_flex,Vina | Lig. Flexível,2,5,-8.885,9.231921970220002,False,False
+vina_flex,Vina | Lig. Flexível,2,6,-8.873,9.374424123994949,False,False
+vina_flex,Vina | Lig. Flexível,2,7,-8.702,2.0381785200554403,False,False
+vina_flex,Vina | Lig. Flexível,2,8,-8.481,2.9970104968246147,False,False
+vina_flex,Vina | Lig. Flexível,2,9,-8.37,2.600247061264638,False,False
+vina_flex,Vina | Lig. Flexível,2,10,-8.341,8.707823677744761,False,False
+vina_flex,Vina | Lig. Flexível,3,1,-9.869,1.443845083715435,True,False
+vina_flex,Vina | Lig. Flexível,3,2,-9.573,2.5817060434913963,False,False
+vina_flex,Vina | Lig. Flexível,3,3,-9.281,1.6822513494398827,True,False
+vina_flex,Vina | Lig. Flexível,3,4,-9.199,9.475352479885743,False,False
+vina_flex,Vina | Lig. Flexível,3,5,-9.092,2.442643988905968,False,False
+vina_flex,Vina | Lig. Flexível,3,6,-9.031,1.15823292246953,True,True
+vina_flex,Vina | Lig. Flexível,3,7,-8.907,9.13980053155092,False,False
+vina_flex,Vina | Lig. Flexível,3,8,-8.867,9.31960521421622,False,False
+vina_flex,Vina | Lig. Flexível,3,9,-8.685,1.8054389458820512,True,False
+vina_flex,Vina | Lig. Flexível,3,10,-8.476,8.884023140685237,False,False
+vina_flex,Vina | Lig. Flexível,4,1,-9.858,1.4778144839072849,True,True
+vina_flex,Vina | Lig. Flexível,4,2,-9.673,2.868277130090466,False,False
+vina_flex,Vina | Lig. Flexível,4,3,-9.483,2.1173340500769795,False,False
+vina_flex,Vina | Lig. Flexível,4,4,-9.398,2.615681751622171,False,False
+vina_flex,Vina | Lig. Flexível,4,5,-9.259,1.7946666314602617,True,False
+vina_flex,Vina | Lig. Flexível,4,6,-9.185,9.470759224845704,False,False
+vina_flex,Vina | Lig. Flexível,4,7,-8.981,1.5014242554987582,True,False
+vina_flex,Vina | Lig. Flexível,4,8,-8.909,9.158850852233677,False,False
+vina_flex,Vina | Lig. Flexível,4,9,-8.826,9.247862124400596,False,False
+vina_flex,Vina | Lig. Flexível,4,10,-8.716,2.749272954731011,False,False
+vina_flex,Vina | Lig. Flexível,5,1,-9.838,1.437233759558752,True,True
+vina_flex,Vina | Lig. Flexível,5,2,-9.625,2.5694889515082715,False,False
+vina_flex,Vina | Lig. Flexível,5,3,-9.222,1.5931566689823935,True,False
+vina_flex,Vina | Lig. Flexível,5,4,-9.174,9.442292811254138,False,False
+vina_flex,Vina | Lig. Flexível,5,5,-9.167,3.0065595023471343,False,False
+vina_flex,Vina | Lig. Flexível,5,6,-8.912,2.0617471257127087,False,False
+vina_flex,Vina | Lig. Flexível,5,7,-8.895,9.091196692553313,False,False
+vina_flex,Vina | Lig. Flexível,5,8,-8.893,9.338991685133893,False,False
+vina_flex,Vina | Lig. Flexível,5,9,-8.717,2.7595108838482454,False,False
+vina_flex,Vina | Lig. Flexível,5,10,-8.544,1.9099391137093673,True,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,1,-6.987,0.6556326325360525,True,True
+vinardo_rigid,Vinardo | Lig. Rígido,1,2,-6.229,7.047821372785515,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,3,-6.215,9.145162367381413,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,4,-6.11,8.536772869069257,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,5,-5.677,9.015333368702798,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,6,-5.339,9.473691076364302,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,7,-4.802,9.092787043479955,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,8,-4.755,9.39665469783713,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,1,9,-4.38,11.275208034700258,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,1,-6.995,0.6564045208558515,True,True
+vinardo_rigid,Vinardo | Lig. Rígido,2,2,-6.232,7.046116140961847,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,3,-6.218,9.145090235644311,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,4,-6.109,8.535058384438225,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,5,-5.663,9.097919646968329,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,6,-5.459,6.613827083263343,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,7,-5.332,9.47453950589928,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,8,-4.807,9.092704917997132,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,9,-4.514,9.226569255041493,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,2,10,-4.375,11.276935683867181,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,1,-6.992,0.6587875480468184,True,True
+vinardo_rigid,Vinardo | Lig. Rígido,3,2,-6.226,7.046958976613737,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,3,-6.214,9.144883624758963,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,4,-6.107,8.543576185267007,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,5,-5.872,8.596175167502382,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,6,-5.339,9.473844600692843,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,7,-4.768,9.37502624420942,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,8,-4.715,9.059715319584996,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,9,-4.514,9.226670508889725,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,3,10,-4.384,11.26453153635168,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,1,-6.979,0.6590148145294086,True,True
+vinardo_rigid,Vinardo | Lig. Rígido,4,2,-6.226,7.046953566203681,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,3,-6.213,9.145075235149159,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,4,-6.11,8.527195429172929,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,5,-5.452,6.4934422946124295,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,6,-5.339,9.473979365914264,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,7,-4.805,9.092865416336886,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,8,-4.804,9.415827285991146,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,9,-4.52,9.226284808319694,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,4,10,-4.38,11.265865791219476,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,1,-6.992,0.6590046010694992,True,True
+vinardo_rigid,Vinardo | Lig. Rígido,5,2,-6.227,7.046540600972498,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,3,-6.219,9.145195451227591,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,4,-6.111,8.540206502344793,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,5,-5.849,8.648673169180789,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,6,-5.334,9.473636732187991,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,7,-4.805,9.092812053125344,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,8,-4.803,9.408895028866608,False,False
+vinardo_rigid,Vinardo | Lig. Rígido,5,9,-4.512,9.224244261872748,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,1,-8.319,1.384098077199623,True,True
+vinardo_flex,Vinardo | Lig. Flexível,1,2,-8.149,2.978641615220447,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,3,-7.05,9.404022883176523,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,4,-7.014,9.456024335087616,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,5,-6.889,1.8119480132421868,True,False
+vinardo_flex,Vinardo | Lig. Flexível,1,6,-6.682,5.417788874375568,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,7,-6.644,7.3742601205659435,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,8,-6.556,3.7216236441701294,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,9,-6.47,7.281375433439228,False,False
+vinardo_flex,Vinardo | Lig. Flexível,1,10,-6.438,8.116612506434898,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,1,-8.333,1.4034547877127528,True,True
+vinardo_flex,Vinardo | Lig. Flexível,2,2,-8.182,3.1521014105977474,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,3,-7.2,1.6998004936100357,True,False
+vinardo_flex,Vinardo | Lig. Flexível,2,4,-7.05,9.459052825549634,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,5,-6.692,5.51055876990151,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,6,-6.578,7.346717227835112,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,7,-6.461,9.393446876720454,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,8,-6.458,7.229637692459476,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,9,-6.427,8.134197950793446,False,False
+vinardo_flex,Vinardo | Lig. Flexível,2,10,-6.303,2.909779893010678,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,1,-8.32,1.4482625010415333,True,True
+vinardo_flex,Vinardo | Lig. Flexível,3,2,-8.18,3.0142092806087124,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,3,-7.339,1.6996057107232478,True,False
+vinardo_flex,Vinardo | Lig. Flexível,3,4,-7.076,9.427543647513346,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,5,-6.709,5.5410668969557175,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,6,-6.685,7.403411730333939,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,7,-6.624,2.8594357759072784,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,8,-6.501,3.744384783964465,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,9,-6.468,7.2234180489837785,False,False
+vinardo_flex,Vinardo | Lig. Flexível,3,10,-6.459,4.914218405927217,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,1,-8.364,1.38189514060054,True,True
+vinardo_flex,Vinardo | Lig. Flexível,4,2,-8.156,3.0159987570773814,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,3,-7.074,9.4101238172799,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,4,-7.057,2.204055139178342,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,5,-6.717,5.803862224250066,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,6,-6.597,7.351649373466107,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,7,-6.584,2.7417864436699486,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,8,-6.502,7.261806097844551,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,9,-6.498,4.844666621339705,False,False
+vinardo_flex,Vinardo | Lig. Flexível,4,10,-6.447,3.7518801413424705,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,1,-8.344,1.3460478484751635,True,True
+vinardo_flex,Vinardo | Lig. Flexível,5,2,-8.151,2.9760041697008632,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,3,-7.339,1.7873611691110876,True,False
+vinardo_flex,Vinardo | Lig. Flexível,5,4,-7.085,9.416399799674378,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,5,-7.051,9.447113237691672,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,6,-6.688,5.532503338210263,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,7,-6.673,2.8688985870351544,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,8,-6.639,7.351226141760822,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,9,-6.565,3.6948397512351856,False,False
+vinardo_flex,Vinardo | Lig. Flexível,5,10,-6.419,8.11254351527976,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,1,-9.81,1.4625618838978305,True,True
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,2,-9.614,2.859988831809824,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,3,-9.547,2.562406139894539,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,4,-9.163,9.339119869316463,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,5,-8.792,8.987307226283932,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,6,-8.785,1.9123162241517082,True,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,7,-8.753,2.5529263199316983,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,8,-8.738,2.87507141229035,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,9,-8.451,8.637781130390978,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,1,10,-8.293,3.4512605716551654,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,1,-9.782,1.460135200141517,True,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,2,-9.781,1.4431474452896882,True,True
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,3,-9.579,2.880873403020474,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,4,-9.107,9.315402292956295,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,5,-8.924,2.28378215879846,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,6,-8.858,2.785243197985245,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,7,-8.848,9.09510204888408,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,8,-8.76,8.985062994663807,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,9,-8.621,1.9464736287213584,True,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,2,10,-8.404,3.6734304742088355,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,1,-9.81,1.4756603980539074,True,True
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,2,-9.594,2.6550469506930785,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,3,-9.421,1.6556404044496358,True,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,4,-9.116,9.30678383982103,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,5,-8.938,2.3287439472649365,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,6,-8.936,9.11143088498854,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,7,-8.904,4.081515432504112,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,8,-8.736,9.027791437193349,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,9,-8.321,3.3919879244501128,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,3,10,-8.053,4.979310300827121,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,1,-9.802,1.4634439579556586,True,True
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,2,-9.541,2.590344763733199,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,3,-9.114,2.95999918964386,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,4,-9.11,9.347460454521654,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,5,-8.955,9.034653291355458,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,6,-8.881,2.977458834372798,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,7,-8.818,1.9019582142744758,True,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,8,-8.801,9.252297891438811,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,9,-8.505,4.102083832873613,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,4,10,-8.241,2.508397466281242,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,1,-9.798,1.4668379291471216,True,True
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,2,-9.585,2.961805586709151,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,3,-9.345,1.702946824568428,True,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,4,-9.09,9.3425485072535,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,5,-8.895,9.051896050573307,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,6,-8.775,2.520670927703422,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,7,-8.728,4.08016562762422,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,8,-8.722,1.9346276929643633,True,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,9,-8.69,2.649199721468876,False,False
+flex_Tyr258,Vina | Lig. Flex + Tyr258 Flex,5,10,-8.259,3.8790312136586964,False,False

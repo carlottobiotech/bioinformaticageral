@@ -1,0 +1,6 @@
+Condição,Energia Top 1 (kcal/mol),RMSD Top 1 (Å),Menor RMSD Médio (Å),Menor RMSD Absoluto (Å),Rank Médio Melhor Pose,Sucesso <=2Å (Top1/Top5/Top10)
+Vina | Lig. Rígido,-10.63 ± 0.01,0.61 ± 0.01,0.61 ± 0.01,0.60,1.0,5/5 | 5/5 | 5/5
+Vina | Lig. Flexível,-9.85 ± 0.01,1.47 ± 0.02,1.22 ± 0.23,0.94,2.8,5/5 | 5/5 | 5/5
+Vinardo | Lig. Rígido,-6.99 ± 0.01,0.66 ± 0.00,0.66 ± 0.00,0.66,1.0,5/5 | 5/5 | 5/5
+Vinardo | Lig. Flexível,-8.34 ± 0.02,1.39 ± 0.04,1.39 ± 0.04,1.35,1.0,5/5 | 5/5 | 5/5
+Vina | Lig. Flex + Tyr258 Flex,-9.80 ± 0.01,1.47 ± 0.01,1.46 ± 0.01,1.44,1.2,5/5 | 5/5 | 5/5
